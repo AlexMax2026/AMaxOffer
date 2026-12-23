@@ -9,9 +9,9 @@
 // @connect      raw.githubusercontent.com                                            
 // @connect      api.ipify.org                                            
 // @connect      qhamqitjzqhavbfbhufc.supabase.co                                            
-// @updateURL    https://github.com/AleXbMaximum/AMaxOffer/raw/refs/heads/master/raw/dist/AMaxOffer.release.user.js                                            
-// @downloadURL  https://github.com/AleXbMaximum/AMaxOffer/raw/refs/heads/master/raw/dist/AMaxOffer.release.user.js                                            
-// @homepageURL  https://github.com/AleXbMaximum/AMaxOffer                                            
+// @updateURL    https://github.com/AlexMax2026/AMaxOffer/raw/refs/heads/master/raw/dist/AMaxOffer.release.user.js                                            
+// @downloadURL  https://github.com/AlexMax2026/AMaxOffer/raw/refs/heads/master/raw/dist/AMaxOffer.release.user.js                                            
+// @homepageURL  https://github.com/AlexMax2026/AMaxOffer                                            
 // @grant        GM.xmlHttpRequest     
 // @grant        GM.cookie     
 // @grant        unsafeWindow     
